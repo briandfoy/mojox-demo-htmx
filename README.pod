@@ -48,21 +48,21 @@ You could run :
 The meta data, such as the source repository and bug tracker, is in
 I<Makefile.PL> or the I<META.*> files it creates. You can find that on
 those CPAN web interfaces, but you can also look at files directly in
-the source repository: L<https://github.com/briandfoy/mojox-htmx-demo>
+the source repository: L<https://github.com/briandfoy/mojox-demo-htmx>
 
 If you find a problem, file a ticket in the L<issue
-tracker|https://github.com/briandfoy/mojox-htmx-demo/issues>.
+tracker|https://github.com/briandfoy/mojox-demo-htmx/issues>.
 
 There are also backup repositories hosted on other services. These
 reflect the state of the main repo and exist only for redundancy:
 
 =over 4
 
-=item * L<https://bitbucket.com/briandfoy/mojox-htmx-demo>
+=item * L<https://bitbucket.com/briandfoy/mojox-demo-htmx>
 
-=item * L<https://codeberg.org/briandfoy/mojox-htmx-demo>
+=item * L<https://codeberg.org/briandfoy/mojox-demo-htmx>
 
-=item * L<https://gitlab.com/briandfoy/mojox-htmx-demo>
+=item * L<https://gitlab.com/briandfoy/mojox-demo-htmx>
 
 =back
 
